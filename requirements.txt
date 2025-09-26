@@ -1,0 +1,7 @@
+streamlit
+PyPDF2
+requests
+sentence-transformers
+scikit-learn
+numpy
+groq
